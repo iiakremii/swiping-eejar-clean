@@ -13,9 +13,9 @@
 ---
 
 <p align="center">
-  <a href="docs/demo.mp4"><img src="docs/demo.gif" alt="Eejar: onboarding, swiping on tenant profiles and publishing a property" width="260"></a>
+  <a href="docs/demo.gif"><img src="docs/demo.gif" alt="Eejar: onboarding, swiping on tenant profiles and publishing a property" width="260"></a>
   <br>
-  <b><a href="docs/demo.mp4">▶ Watch the demo in full quality</a></b> (23 seconds, no sound)
+  <b><a href="https://github.com/iiakremii/swiping-eejar-clean/raw/main/docs/demo.mp4">Download the full-quality video</a></b> (23 seconds, no sound)
 </p>
 
 ## Overview
