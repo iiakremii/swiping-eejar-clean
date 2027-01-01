@@ -12,6 +12,12 @@
 
 ---
 
+<p align="center">
+  <a href="docs/demo.mp4"><img src="docs/demo.gif" alt="Eejar: onboarding, swiping on tenant profiles and publishing a property" width="260"></a>
+  <br>
+  <b><a href="docs/demo.mp4">▶ Watch the demo in full quality</a></b> (23 seconds, no sound)
+</p>
+
 ## Overview
 
 *Eejar* means "rent". The app replaces long lists of rental files with a simple gesture: a landlord swipes right on a tenant profile they like and left on one they don't. Landlords can also publish a property and follow their matches. The interface is in French and the sample locations are in Tunis.
